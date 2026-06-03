@@ -1,0 +1,7 @@
+x=lambda x,y:x*2+3+y
+print(x(2,4))
+
+check = lambda x:"positive" if x>0  else "negative" if x<0 else zero
+print(check(5))   
+print(check(-3))  
+print(check(0))
